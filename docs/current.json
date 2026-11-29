@@ -1,36 +1,36 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "status": "ready",
-  "generated_at": "2026-11-28T09:22:46.724287+00:00",
+  "generated_at": "2026-11-29T09:20:41.904188+00:00",
   "stories": [
     {
-      "title": "What does multimodal AI mean?",
-      "summary": "A multimodal model can work with more than one kind of input or output, such as text, images, audio, or video. The supported capabilities vary by model.",
-      "source": "Google AI for Developers",
-      "url": "https://ai.google.dev/gemini-api/docs",
-      "published": "2026-11-28T09:22:49.069153+00:00",
+      "title": "What is a context window?",
+      "summary": "A context window is the text and other input a model can consider in one request. Longer context can help with large documents, but useful answers still depend on relevance and clear instructions.",
+      "source": "Anthropic Docs",
+      "url": "https://docs.anthropic.com/en/docs/build-with-claude/context-windows",
+      "published": "2026-11-29T09:20:42.568400+00:00",
       "priority": 0,
       "kind": "evergreen"
     }
   ],
   "story": {
-    "title": "What does multimodal AI mean?",
-    "summary": "A multimodal model can work with more than one kind of input or output, such as text, images, audio, or video. The supported capabilities vary by model.",
-    "source": "Google AI for Developers",
-    "url": "https://ai.google.dev/gemini-api/docs",
-    "published": "2026-11-28T09:22:49.069153+00:00",
+    "title": "What is a context window?",
+    "summary": "A context window is the text and other input a model can consider in one request. Longer context can help with large documents, but useful answers still depend on relevance and clear instructions.",
+    "source": "Anthropic Docs",
+    "url": "https://docs.anthropic.com/en/docs/build-with-claude/context-windows",
+    "published": "2026-11-29T09:20:42.568400+00:00",
     "priority": 0,
     "kind": "evergreen"
   },
-  "caption": "Today's AI Brief: an evergreen AI explainer.\n\nNo new eligible stories were available today; this post is clearly labeled as background reading.\n\n1. What does multimodal AI mean?\nA multimodal model can work with more than one kind of input or output, such as text, images, audio, or video…\nSource: Google AI for Developers\nhttps://ai.google.dev/gemini-api/docs\n\nAI Brief · Evergreen AI explainer",
+  "caption": "Today's AI Brief: an evergreen AI explainer.\n\nNo new eligible stories were available today; this post is clearly labeled as background reading.\n\n1. What is a context window?\nA context window is the text and other input a model can consider in one request. Longer context can help wit…\nSource: Anthropic Docs\nhttps://docs.anthropic.com/en/docs/build-with-claude/context-windows\n\nAI Brief · Evergreen AI explainer",
   "alt_texts": [
-    "AI Brief evergreen explainer image. Headline: What does multimodal AI mean?. Source: Google AI for Developers."
+    "AI Brief evergreen explainer image. Headline: What is a context window?. Source: Anthropic Docs."
   ],
   "image_paths": [
-    "posts/2026-11-28-01.jpg"
+    "posts/2026-11-29-01.jpg"
   ],
   "image_urls": [
-    "https://avinashkempi.github.io/ai-brief-instagram/posts/2026-11-28-01.jpg"
+    "https://avinashkempi.github.io/ai-brief-instagram/posts/2026-11-29-01.jpg"
   ],
   "carousel": false,
   "content_type": "evergreen"
