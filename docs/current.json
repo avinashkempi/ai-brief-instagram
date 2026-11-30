@@ -1,37 +1,79 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "status": "ready",
-  "generated_at": "2026-11-29T09:20:41.904188+00:00",
+  "generated_at": "2026-11-30T10:30:24.845424+00:00",
   "stories": [
     {
-      "title": "What is a context window?",
-      "summary": "A context window is the text and other input a model can consider in one request. Longer context can help with large documents, but useful answers still depend on relevance and clear instructions.",
-      "source": "Anthropic Docs",
-      "url": "https://docs.anthropic.com/en/docs/build-with-claude/context-windows",
-      "published": "2026-11-29T09:20:42.568400+00:00",
-      "priority": 0,
-      "kind": "evergreen"
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "url": "https://arxiv.org/abs/2611.35062",
+      "published": "2026-11-30T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "priority": 2,
+      "summary": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities support continuously unfolding social histories from which meaningful stories can be discovered, experienced from different perspectives, and shaped through user participation. By bringing emergent storytelling, cinematic visual quality, and playability together, Zoooo-WM supports character-driven story development and visualization for filmmaking, evolving social encounters and controllable experiences for games, and interactive cinema in which audiences can enter a story and influence its course."
+    },
+    {
+      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+      "url": "https://arxiv.org/abs/2611.35069",
+      "published": "2026-11-30T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "priority": 2,
+      "summary": "arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU. After a long period in which the code no longer compiled on current hardware, we revived it and extended it with a new family of finite-domain potential heuristics. The extension is deliberately non-invasive: the original atomic sidecar format and its default behavior are preserved, while a versioned sidecar carries conjunctions of state-bit literals and two integer weights per feature. Offline, a mixed-integer linear program selects unary and pairwise features and their weights; online, the GPU evaluates the resulting potential in the existing A* loop. On the 1,827 tasks of a recent GPU-planning benchmark suite, the revived planner with unary potentials solves 668 tasks in five minutes, more than the published results of a GPU-accelerated h2 planner in thirty (obtained on different hardware); a portfolio that runs it for five minutes and then hands over to Fast Downward with LM-cut solves 1,003 tasks within thirty minutes, against 968 for LM-cut alone."
+    },
+    {
+      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+      "url": "https://arxiv.org/abs/2611.35150",
+      "published": "2026-11-30T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "priority": 2,
+      "summary": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval. In this paper, we present TRIDENT, a secure agentic AI framework that supports data-dependent replanning, while provably bounding how much untrusted data can influence planning and ensuring that its security policies come only from trusted inputs. TRIDENT splits the agent across three LLMs: a Planner-LLM that never reads raw untrusted text, a Data-LLM that reads it but holds no permissions, and a Policy-LLM that writes the policies. A reference monitor checks every LLM output deterministically. The monitor lets the planner learn from untrusted data only through finite-range answers and feedback, and meters them against an influence budget $\\beta$ and a feedback budget $\\sigma$. For fixed trusted inputs and randomness, the attacker can select among at most $2^{\\beta+\\sigma}$ observable traces, and every executed call passes the root policy. We prove both guarantees and machine-check the proofs in a Lean formalization of the security model. We also evaluate TRIDENT with four models on AgentDojo and on ReplanInject, a new benchmark of tasks whose plans depend on the injected content, and we test it against adaptive attacks. On ReplanInject, TRIDENT completes 54\\% to 74\\% of tasks under attack, more on average than any other defense we evaluate, and with a human in the loop, no tested attack succeeds."
+    },
+    {
+      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+      "url": "https://arxiv.org/abs/2611.35156",
+      "published": "2026-11-30T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "priority": 2,
+      "summary": "arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootstrap exact-match gaps are +3.76 [+2.81, +4.76] on the four-set multi-hop QA average and +3.45 [+2.17, +4.78] on BC+, which passes our preregistered EM bars. It is not a mechanism pass. The posterior term changes the per-update target by a median 1.05% at the paper's dose, below our preregistered 2% inactivity line. Seed-level intervals at n=3 include zero, and the largest contributor is one control seed that began to destabilise. Against an added control, TreePO with ordinary ratio clipping, the BC+ gap is +0.08 [-1.24, +1.41] and the QA gap is +1.98 [+1.03, +2.94], declining across seeds (3.78, 2.10, 0.05). At 4x dose the unclipped control failed in training on both seeds, while the clipped TreePO and TreeOPSD runs completed. Tree sampling matches GRPO in generated tokens (1.03x) but not in trained tokens (1.48x), in an implementation without Zou et al.'s unique-turn reconstruction. Best-checkpoint selection shrinks the gap toward zero. Our BC+ result says the finite posterior target did not beat ordinary clipping of the same tree backup in this setting. It does not say any bound works: in Zou et al.'s own results the bounded-ratio GSPO baseline trails TreeOPSD. Preregistration, code, and result packages are public."
+    },
+    {
+      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+      "url": "https://arxiv.org/abs/2611.35158",
+      "published": "2026-11-30T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "priority": 2,
+      "summary": "arXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to particular models. In this paper, we evaluate five frontier models on counterfactual letter-string analogies in a scrambled alphabet that covers six transformation tasks at two interval sizes, with 1,200 problems per model configuration. Under the evaluated settings, GPT-5.4 at high reasoning effort achieves the highest overall accuracy at both intervals (99.17% and 97.33%), followed by Kimi-K3, DeepSeek-V4-Pro, Qwen3.8-27B, and GLM-5.3. The overall ranking remains stable as interval size increases, but performance declines vary substantially: GLM-5.3 falls from 58.67% to 29.50%, which is below the previously reported interval-2 human baseline of 51.5%. Task-level results highlight sequence correction as a recurring difficulty across several models. Comparisons across GPT-5.4 reasoning-effort settings further demonstrate sensitivity to inference configuration, while longer inference latency across providers does not consistently correspond to higher accuracy. These findings establish a comparative baseline for analogical reasoning under the tested configurations and motivate further evaluation with matched inference budgets."
     }
   ],
   "story": {
-    "title": "What is a context window?",
-    "summary": "A context window is the text and other input a model can consider in one request. Longer context can help with large documents, but useful answers still depend on relevance and clear instructions.",
-    "source": "Anthropic Docs",
-    "url": "https://docs.anthropic.com/en/docs/build-with-claude/context-windows",
-    "published": "2026-11-29T09:20:42.568400+00:00",
-    "priority": 0,
-    "kind": "evergreen"
+    "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+    "url": "https://arxiv.org/abs/2611.35062",
+    "published": "2026-11-30T05:00:00+00:00",
+    "source": "arXiv cs.AI",
+    "priority": 2,
+    "summary": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities support continuously unfolding social histories from which meaningful stories can be discovered, experienced from different perspectives, and shaped through user participation. By bringing emergent storytelling, cinematic visual quality, and playability together, Zoooo-WM supports character-driven story development and visualization for filmmaking, evolving social encounters and controllable experiences for games, and interactive cinema in which audiences can enter a story and influence its course."
   },
-  "caption": "Today's AI Brief: an evergreen AI explainer.\n\nNo new eligible stories were available today; this post is clearly labeled as background reading.\n\n1. What is a context window?\nA context window is the text and other input a model can consider in one request. Longer context can help wit…\nSource: Anthropic Docs\nhttps://docs.anthropic.com/en/docs/build-with-claude/context-windows\n\nAI Brief · Evergreen AI explainer",
+  "caption": "Today's AI Brief: 5 developments.\n\nSwipe through for the stories and sources.\n\n1. Toward Social World Models: Emergent Stories and Playable Cinematic Worlds\narXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evol…\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2611.35062\n\n2. After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner\narXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical p…\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2611.35069\n\n3. Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems\narXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many syst…\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2611.35150\n\n4. A Preregistered Replication of TreeOPSD on Qwen3-4B\narXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.…\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2611.35156\n\n5. Alphabet-Sequence Analogical Reasoning Across Large Language Models\narXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language mod…\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2611.35158\n\nAI Brief · Daily AI developments",
   "alt_texts": [
-    "AI Brief evergreen explainer image. Headline: What is a context window?. Source: Anthropic Docs."
+    "AI Brief news image. Headline: Toward Social World Models: Emergent Stories and Playable Cinematic Worlds. Source: arXiv cs.AI.",
+    "AI Brief news image. Headline: After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner. Source: arXiv cs.AI.",
+    "AI Brief news image. Headline: Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems. Source: arXiv cs.AI.",
+    "AI Brief news image. Headline: A Preregistered Replication of TreeOPSD on Qwen3-4B. Source: arXiv cs.AI.",
+    "AI Brief news image. Headline: Alphabet-Sequence Analogical Reasoning Across Large Language Models. Source: arXiv cs.AI."
   ],
   "image_paths": [
-    "posts/2026-11-29-01.jpg"
+    "posts/2026-11-30-01.jpg",
+    "posts/2026-11-30-02.jpg",
+    "posts/2026-11-30-03.jpg",
+    "posts/2026-11-30-04.jpg",
+    "posts/2026-11-30-05.jpg"
   ],
   "image_urls": [
-    "https://avinashkempi.github.io/ai-brief-instagram/posts/2026-11-29-01.jpg"
+    "https://avinashkempi.github.io/ai-brief-instagram/posts/2026-11-30-01.jpg",
+    "https://avinashkempi.github.io/ai-brief-instagram/posts/2026-11-30-02.jpg",
+    "https://avinashkempi.github.io/ai-brief-instagram/posts/2026-11-30-03.jpg",
+    "https://avinashkempi.github.io/ai-brief-instagram/posts/2026-11-30-04.jpg",
+    "https://avinashkempi.github.io/ai-brief-instagram/posts/2026-11-30-05.jpg"
   ],
-  "carousel": false,
-  "content_type": "evergreen"
+  "carousel": true,
+  "content_type": "news"
 }
