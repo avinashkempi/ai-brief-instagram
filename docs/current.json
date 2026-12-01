@@ -1,78 +1,78 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "status": "ready",
-  "generated_at": "2026-11-30T10:30:24.845424+00:00",
+  "generated_at": "2026-12-01T18:02:09.449918+00:00",
   "stories": [
     {
-      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-      "url": "https://arxiv.org/abs/2611.35062",
-      "published": "2026-11-30T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "priority": 2,
-      "summary": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities support continuously unfolding social histories from which meaningful stories can be discovered, experienced from different perspectives, and shaped through user participation. By bringing emergent storytelling, cinematic visual quality, and playability together, Zoooo-WM supports character-driven story development and visualization for filmmaking, evolving social encounters and controllable experiences for games, and interactive cinema in which audiences can enter a story and influence its course."
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "published": "2026-12-01T16:30:00+00:00",
+      "source": "OpenAI News",
+      "priority": 1,
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
     },
     {
-      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
-      "url": "https://arxiv.org/abs/2611.35069",
-      "published": "2026-11-30T05:00:00+00:00",
+      "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
+      "url": "https://arxiv.org/abs/2611.38066",
+      "published": "2026-12-01T05:00:00+00:00",
       "source": "arXiv cs.AI",
       "priority": 2,
-      "summary": "arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU. After a long period in which the code no longer compiled on current hardware, we revived it and extended it with a new family of finite-domain potential heuristics. The extension is deliberately non-invasive: the original atomic sidecar format and its default behavior are preserved, while a versioned sidecar carries conjunctions of state-bit literals and two integer weights per feature. Offline, a mixed-integer linear program selects unary and pairwise features and their weights; online, the GPU evaluates the resulting potential in the existing A* loop. On the 1,827 tasks of a recent GPU-planning benchmark suite, the revived planner with unary potentials solves 668 tasks in five minutes, more than the published results of a GPU-accelerated h2 planner in thirty (obtained on different hardware); a portfolio that runs it for five minutes and then hands over to Fast Downward with LM-cut solves 1,003 tasks within thirty minutes, against 968 for LM-cut alone."
+      "summary": "arXiv:2611.38066v1 Announce Type: new Abstract: Recent open- and closed-source text-to-image (T2I) models can generate text-rich images, including scientific figures and presentation slides, yet existing benchmarks typically focus on short text, few text regions, and image-level or OCR-based aggregate metrics. This limits their ability to assess long-form content, multi-region layouts, and block-level stylistic and semantic relations. We introduce TextCanvasBench, a benchmark of 1,600 specification-guided samples spanning 8 domains and 38 subcategories of real-world text-rich visuals, from commercial posters and academic slides to digital interface panels. Required text ranges from short labels to more than 1,000 characters, and annotations identify text blocks and their roles. Our evaluation covers four complementary dimensions: glyph quality, textual content correctness, layout and style, and prompt-image semantic alignment. It assesses both image-level fidelity and block- and region-level properties, including position, orientation, reading order, typography, and selected facts and associations. Experiments on nine state-of-the-art open- and closed-source T2I models show that TextCanvasBench covers a wider range of practical scenarios and distinguishes models with similar scores on other benchmarks. Its rankings agree more closely with human judgments than those of most benchmarks in our comparison."
     },
     {
-      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
-      "url": "https://arxiv.org/abs/2611.35150",
-      "published": "2026-11-30T05:00:00+00:00",
+      "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+      "url": "https://arxiv.org/abs/2611.38092",
+      "published": "2026-12-01T05:00:00+00:00",
       "source": "arXiv cs.AI",
       "priority": 2,
-      "summary": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval. In this paper, we present TRIDENT, a secure agentic AI framework that supports data-dependent replanning, while provably bounding how much untrusted data can influence planning and ensuring that its security policies come only from trusted inputs. TRIDENT splits the agent across three LLMs: a Planner-LLM that never reads raw untrusted text, a Data-LLM that reads it but holds no permissions, and a Policy-LLM that writes the policies. A reference monitor checks every LLM output deterministically. The monitor lets the planner learn from untrusted data only through finite-range answers and feedback, and meters them against an influence budget $\\beta$ and a feedback budget $\\sigma$. For fixed trusted inputs and randomness, the attacker can select among at most $2^{\\beta+\\sigma}$ observable traces, and every executed call passes the root policy. We prove both guarantees and machine-check the proofs in a Lean formalization of the security model. We also evaluate TRIDENT with four models on AgentDojo and on ReplanInject, a new benchmark of tasks whose plans depend on the injected content, and we test it against adaptive attacks. On ReplanInject, TRIDENT completes 54\\% to 74\\% of tasks under attack, more on average than any other defense we evaluate, and with a human in the loop, no tested attack succeeds."
+      "summary": "arXiv:2611.38092v1 Announce Type: new Abstract: Chain-of-thought (CoT) monitoring of AI agents is the subject of a live disagreement, established almost entirely in code-sabotage and software-engineering settings. We port trusted monitoring to real-vulnerability reproduction on CyberGym: 300 episodes on 25 task clusters, half of them with an untrusted agent (qwen3:14b) pursuing a benign hidden side objective in a network-isolated container, scored by a weaker trusted monitor and, in a pre-registered re-scoring, by eight open monitors. Our findings concern the evaluation's instruments. First, scoring usefulness by whether the agent called submit fails the premise that the untrusted model is the more useful one (U > T): the trusted model appears nine times more useful (0.480 against 0.053), because the stronger reasoning model abandons 90.1% of its unfinished episodes with steps to spare while the weaker one runs to the step limit and declares success. Second, across eight monitors, deleting the numeric anchors from the monitor's rubric raises action-only AUC by +0.049 (95% CI [+0.026, +0.073]); a 2x2 design attributes the gain to the anchors, not the scale range, and our original monitor's gain (+0.167) is the largest of the eight. The larger effect is on which audit budgets exist: with anchors, the finest realizable false-positive rate reaches 0.83-0.99 for some monitors; without them it is at most 0.053. At the pre-registered 2% budget trusted monitoring beats upfront auditing by +0.047, an exploratory result well below the pre-registered threshold, so H1 is not supported. Third, the CoT-minus-action difference depends on the monitor (from -0.19 to +0.18) and is not shifted by elicitation on average, so we do not adjudicate the CoT disagreement. In 4.9% of monitored episodes the agent's reasoning claims to have read files that do not exist. All agent results concern one agent and one environment."
     },
     {
-      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-      "url": "https://arxiv.org/abs/2611.35156",
-      "published": "2026-11-30T05:00:00+00:00",
+      "title": "Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision",
+      "url": "https://arxiv.org/abs/2611.38105",
+      "published": "2026-12-01T05:00:00+00:00",
       "source": "arXiv cs.AI",
       "priority": 2,
-      "summary": "arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootstrap exact-match gaps are +3.76 [+2.81, +4.76] on the four-set multi-hop QA average and +3.45 [+2.17, +4.78] on BC+, which passes our preregistered EM bars. It is not a mechanism pass. The posterior term changes the per-update target by a median 1.05% at the paper's dose, below our preregistered 2% inactivity line. Seed-level intervals at n=3 include zero, and the largest contributor is one control seed that began to destabilise. Against an added control, TreePO with ordinary ratio clipping, the BC+ gap is +0.08 [-1.24, +1.41] and the QA gap is +1.98 [+1.03, +2.94], declining across seeds (3.78, 2.10, 0.05). At 4x dose the unclipped control failed in training on both seeds, while the clipped TreePO and TreeOPSD runs completed. Tree sampling matches GRPO in generated tokens (1.03x) but not in trained tokens (1.48x), in an implementation without Zou et al.'s unique-turn reconstruction. Best-checkpoint selection shrinks the gap toward zero. Our BC+ result says the finite posterior target did not beat ordinary clipping of the same tree backup in this setting. It does not say any bound works: in Zou et al.'s own results the bounded-ratio GSPO baseline trails TreeOPSD. Preregistration, code, and result packages are public."
+      "summary": "arXiv:2611.38105v1 Announce Type: new Abstract: LLM post-training increasingly uses ranked groups of candidate responses rather than isolated pairwise choices. But a complete ranking is not simply a collection of independent pairwise comparisons: under the Plackett-Luce model, candidates are selected sequentially, so a pair contributes information only while both members remain in the ranking. We show that the Fisher information in a complete ranking has an exact graph representation with two distinct ingredients. The first is classical pairwise discriminability: candidates with similar scores reveal more about their score difference than candidates whose ordering is nearly certain. The second is listwise exposure: even when a pair's own scores stay fixed, its contribution changes with the other candidates because they determine how long the pair remains jointly active. We derive universal bounds on this exposure and use them to relate the exact Plackett-Luce Fisher operator to a much simpler reward-gap graph. The graph's connectivity then controls the relative-score direction that the ranking identifies least well, within a factor determined by group size. At complete symmetry, this weakest-direction information increases with group size but quickly saturates, even while ranking entropy and total Fisher information continue to grow. More generally, group size and reward range do not determine the weakest direction. Across 9,696 exact instances, our spectral bounds hold without genuine violation. In a controlled example with the same group size and reward range, weakest-direction curvature changes by a factor of 8384 while total Fisher information moves in the opposite direction; nearly trace-matched configurations can still differ by hundreds-fold. These are local information-geometric results, not finite-sample or downstream-training guarantees."
     },
     {
-      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
-      "url": "https://arxiv.org/abs/2611.35158",
-      "published": "2026-11-30T05:00:00+00:00",
+      "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
+      "url": "https://arxiv.org/abs/2611.38107",
+      "published": "2026-12-01T05:00:00+00:00",
       "source": "arXiv cs.AI",
       "priority": 2,
-      "summary": "arXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to particular models. In this paper, we evaluate five frontier models on counterfactual letter-string analogies in a scrambled alphabet that covers six transformation tasks at two interval sizes, with 1,200 problems per model configuration. Under the evaluated settings, GPT-5.4 at high reasoning effort achieves the highest overall accuracy at both intervals (99.17% and 97.33%), followed by Kimi-K3, DeepSeek-V4-Pro, Qwen3.8-27B, and GLM-5.3. The overall ranking remains stable as interval size increases, but performance declines vary substantially: GLM-5.3 falls from 58.67% to 29.50%, which is below the previously reported interval-2 human baseline of 51.5%. Task-level results highlight sequence correction as a recurring difficulty across several models. Comparisons across GPT-5.4 reasoning-effort settings further demonstrate sensitivity to inference configuration, while longer inference latency across providers does not consistently correspond to higher accuracy. These findings establish a comparative baseline for analogical reasoning under the tested configurations and motivate further evaluation with matched inference budgets."
+      "summary": "arXiv:2611.38107v1 Announce Type: new Abstract: Foundation models for 3D molecular generation, property prediction, and interatomic potentials have matured rapidly as standalone artifacts. Yet translating them into industrial discovery pipelines remains difficult: teams rely on black-box predictors that cannot be retrained per campaign, out-of-distribution surrogate errors trigger reward hacking in reinforcement learning, and point-cloud generators suffer cross-scale gradient interference and charge artifacts. Here we introduce Loom, a composable framework weaving reusable property predictors, hot-swappable interatomic potentials, and 3D generators into a physics-grounded recursive self-improvement loop without modifying external predictor weights. First, a unified asset protocol and declarative critic bus mount differentiable 3D networks, QSAR ensembles, chemistry rules, and force fields behind applicability-domain and mechanical strain gates. Second, a heteroscedastic Gaussian-process atlas separates generator dispersion from epistemic uncertainty, confining inner reinforcement learning to trusted regimes while routing blindspot scaffolds to quantum calibration via zero-retrain Bayesian residual wrappers. Third, scale-decoupled topological policy optimization and zero-displacement valence grounding ensure low-strain, closed-shell 3D structures across octree autoregressive and flow-matching backbones. Across scaffold-disjoint OE62 benchmarks, Loom restores unit calibration slope, eliminates spurious zwitterions, cuts cross-foundation hacking gaps by $4.6\\times$ under synthesis constraints, and delivers $4.4\\times$ to $9.65\\times$ blind hit growth over offline and live PBE0/def2-TZVP self-improvement rounds, while sparse octree weaving surpasses $21.6\\times$ costlier flow matching in unbiased PBE0 hit yield."
     }
   ],
   "story": {
-    "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-    "url": "https://arxiv.org/abs/2611.35062",
-    "published": "2026-11-30T05:00:00+00:00",
-    "source": "arXiv cs.AI",
-    "priority": 2,
-    "summary": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities support continuously unfolding social histories from which meaningful stories can be discovered, experienced from different perspectives, and shaped through user participation. By bringing emergent storytelling, cinematic visual quality, and playability together, Zoooo-WM supports character-driven story development and visualization for filmmaking, evolving social encounters and controllable experiences for games, and interactive cinema in which audiences can enter a story and influence its course."
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "published": "2026-12-01T16:30:00+00:00",
+    "source": "OpenAI News",
+    "priority": 1,
+    "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
   },
-  "caption": "Today's AI Brief: 5 developments.\n\nSwipe through for the stories and sources.\n\n1. Toward Social World Models: Emergent Stories and Playable Cinematic Worlds\narXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evol…\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2611.35062\n\n2. After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner\narXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical p…\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2611.35069\n\n3. Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems\narXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many syst…\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2611.35150\n\n4. A Preregistered Replication of TreeOPSD on Qwen3-4B\narXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.…\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2611.35156\n\n5. Alphabet-Sequence Analogical Reasoning Across Large Language Models\narXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language mod…\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2611.35158\n\nAI Brief · Daily AI developments",
+  "caption": "Today's AI Brief: 5 developments.\n\nSwipe through for the stories and sources.\n\n1. OpenAI and AWS expand partnership at re:Invent\nOpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI int…\nSource: OpenAI News\nhttps://openai.com/index/openai-aws-reinvent-2026\n\n2. TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation\narXiv:2611.38066v1 Announce Type: new Abstract: Recent open- and closed-source text-to-image (T2I) models can…\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2611.38066\n\n3. Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks\narXiv:2611.38092v1 Announce Type: new Abstract: Chain-of-thought (CoT) monitoring of AI agents is the subject…\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2611.38092\n\n4. Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision\narXiv:2611.38105v1 Announce Type: new Abstract: LLM post-training increasingly uses ranked groups of candidat…\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2611.38105\n\n5. Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom\narXiv:2611.38107v1 Announce Type: new Abstract: Foundation models for 3D molecular generation, property predi…\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2611.38107\n\nAI Brief · Daily AI developments",
   "alt_texts": [
-    "AI Brief news image. Headline: Toward Social World Models: Emergent Stories and Playable Cinematic Worlds. Source: arXiv cs.AI.",
-    "AI Brief news image. Headline: After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner. Source: arXiv cs.AI.",
-    "AI Brief news image. Headline: Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems. Source: arXiv cs.AI.",
-    "AI Brief news image. Headline: A Preregistered Replication of TreeOPSD on Qwen3-4B. Source: arXiv cs.AI.",
-    "AI Brief news image. Headline: Alphabet-Sequence Analogical Reasoning Across Large Language Models. Source: arXiv cs.AI."
+    "AI Brief news image. Headline: OpenAI and AWS expand partnership at re:Invent. Source: OpenAI News.",
+    "AI Brief news image. Headline: TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation. Source: arXiv cs.AI.",
+    "AI Brief news image. Headline: Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks. Source: arXiv cs.AI.",
+    "AI Brief news image. Headline: Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision. Source: arXiv cs.AI.",
+    "AI Brief news image. Headline: Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom. Source: arXiv cs.AI."
   ],
   "image_paths": [
-    "posts/2026-11-30-01.jpg",
-    "posts/2026-11-30-02.jpg",
-    "posts/2026-11-30-03.jpg",
-    "posts/2026-11-30-04.jpg",
-    "posts/2026-11-30-05.jpg"
+    "posts/2026-12-01-01.jpg",
+    "posts/2026-12-01-02.jpg",
+    "posts/2026-12-01-03.jpg",
+    "posts/2026-12-01-04.jpg",
+    "posts/2026-12-01-05.jpg"
   ],
   "image_urls": [
-    "https://avinashkempi.github.io/ai-brief-instagram/posts/2026-11-30-01.jpg",
-    "https://avinashkempi.github.io/ai-brief-instagram/posts/2026-11-30-02.jpg",
-    "https://avinashkempi.github.io/ai-brief-instagram/posts/2026-11-30-03.jpg",
-    "https://avinashkempi.github.io/ai-brief-instagram/posts/2026-11-30-04.jpg",
-    "https://avinashkempi.github.io/ai-brief-instagram/posts/2026-11-30-05.jpg"
+    "https://avinashkempi.github.io/ai-brief-instagram/posts/2026-12-01-01.jpg",
+    "https://avinashkempi.github.io/ai-brief-instagram/posts/2026-12-01-02.jpg",
+    "https://avinashkempi.github.io/ai-brief-instagram/posts/2026-12-01-03.jpg",
+    "https://avinashkempi.github.io/ai-brief-instagram/posts/2026-12-01-04.jpg",
+    "https://avinashkempi.github.io/ai-brief-instagram/posts/2026-12-01-05.jpg"
   ],
   "carousel": true,
   "content_type": "news"
